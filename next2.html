@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <title>For You</title>
+    <link rel="icon" type="jpg" href="favicon.ico">
+    <style>
+        * { margin: 0; padding: 0; overflow: hidden; }
+        
+        body {
+            background: #000;
+        }
+        
+        .slider {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: #667eea;
+            animation: fadeZoom 45s infinite;
+        }
+
+        .slide:nth-child(1) { animation-delay: 0s; }
+        .slide:nth-child(2) { animation-delay: 5s; }
+        .slide:nth-child(3) { animation-delay: 10s; }
+        .slide:nth-child(4) { animation-delay: 15s; }
+        .slide:nth-child(5) { animation-delay: 20s; }
+        .slide:nth-child(6) { animation-delay: 25s; }
+        .slide:nth-child(7) { animation-delay: 30s; }
+        .slide:nth-child(8) { animation-delay: 35s; }
+        .slide:nth-child(9) { animation-delay: 40s; }
+
+        @keyframes fadeZoom {
+            0% { opacity: 0; transform: scale(1.1); }
+            5% { opacity: 1; transform: scale(1); }
+            20% { opacity: 1; transform: scale(1); }
+            25% { opacity: 0; transform: scale(0.95); }
+            100% { opacity: 0; transform: scale(0.95); }
+        }
+.side-text {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    font-weight: 700; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.5;
+    color: rgb(10, 0, 0);
+    text-align: center;
+    width: 24vw;
+    max-height: 90vh;
+    overflow-y: hidden;
+    padding: 0;
+    z-index: 100;
+    background: none;
+    border-radius: 0;
+    backdrop-filter: none;
+    border: none;    
+    letter-spacing: 1px;
+}
+
+.side-text.left { left: 1vw; }
+.side-text.right { right: 1vw; }
+    </style>
+</head>
+
+<body>
+
+    <audio id="bgmusic" loop>
+
+            <source src="Until I found you.mp3" type="audio/mpeg">
+
+                </audio>
+                <button id="playbtn" style="
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 999;
+    padding: 18px 35px;
+    font-size: 20px;
+    background: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;"> Tap to start ❤️ </button>
+
+   <script>
+window.addEventListener('DOMContentLoaded', () => {
+    const music = document.getElementById('bgmusic');
+    const btn = document.getElementById('playbtn');
+
+    btn.onclick = async function() {
+        console.log('Button clicked');
+        console.log('Paused:', music.paused);
+        console.log('Src:', music.currentSrc);
+        
+        try {
+            if (music.paused) {
+                await music.play();
+                btn.innerHTML = '⏸️ Pause Song ⏸️';
+                console.log('Playing now ✅');
+            } else {
+                music.pause();
+                btn.innerHTML = '▶️ Play Song ▶️';
+                console.log('Paused ⏸️');
+            }
+        } catch(err) {
+            alert('Error: ' + err.message);
+            console.log('FULL ERROR:', err);
+        }
+    }
+});
+</script>
+
+     <div class="slider">
+        <div class="slider-track">
+            <div class="slide" style="background-image: url(p9.jpeg);"></div>
+            <div class="slide" style="background-image: url(p1.jpg);"></div>
+            <div class="slide" style="background-image: url(p2.jpg);"></div>
+            <div class="slide" style="background-image: url(p3.jpg);"></div>
+            <div class="slide" style="background-image: url(p4.jpg);"></div>
+            <div class="slide" style="background-image: url(p5.jpg);"></div>
+            <div class="slide" style="background-image: url(p6.jpg);"></div>
+            <div class="slide" style="background-image: url(p7.jpg);"></div>
+            <div class="slide" style="background-image: url(p8.jpg);"></div>
+        </div>
+    </div>
+   <div class="side-text left"> Hey baby ik I have did alot many mistakes in my life as a Son as a brother as a partner. I know i could be good any one of them ever even Idk ever I can be or not but yes baby the day you came in my life my life changed from left to right my life which was off track came on track can say i was going on track came on right track now I guess soo I came but Ik I didn’t came fully I’ve made mistakes in my life alot hurted you alot and yes made you cry every single day which I didn’t wanted too but Idk why and how do I do it sometimes I just feel like why I came here I miss my family I miss you I just miss each and everyone in my life sometimes I feel like I should die because I’ve did many things which makes me think that Uk the time when you said chinu said this to mom and dad ki tumhi maja saathi kai kellai fkt bhai saathi kellai I felt soo hurted khup khup khup hurt zaal malla it was like an missiel hitting me the time I read that message I was full of tears I didn’t slept whole night I texted chinu right away kii me itk bekaar ahe ka tu ghe MCA mdhe admission me ahe tuja sobat it was so though for me Ik im hurting my parents too idk why im doing such stuff idk why. Ik im here for my dreams and also working on that but sometimes I just feel like no yrr I should go back. Mom dad tr jaaude the amount of pain and sorrow I’ve gave you no one else in the world gave you ik and sometimes im like I dont deserve you. But babu I love you like hell I want to marry you </div>
+
+   <div class="side-text right">  I want to grow old with you till my last breath off life Uk baby that day when you took bappa shapt and cats dogs waali swear I really thought I lost you and was hurted like hell because you brought your most important thing jn between I cried like hell please dont do that ever ever ever again. You know my day starts and ends with you ik distance is only then problem between us right now and also you dont trust me completely Im trying and working on it to build it and gain that again I will do it for sure. Baby my love is soo wreak that someone else comes in between and it will break down no not at all there is no one in this fucking world who can separate us Im gonna marry you and you are gonna marry me we are gonna have a happy family together. I hate whenever you cry I cant see you crying baby I just break down I pieces when I see and hear you crying baby. I love you soo much babu please malla kdhi sodun noko jaau maaja kainai hou shkt tuja shivaai kahi hii nahi you are only the person in my life babu. Me ithe ardhya peksha jaast days radat kaadlet baby in loneliness I just feel lonely i cry a lot in room khup khup saara I just want you to understand me a but nothing else my love I wanna see we and family together in BMW. Bs babu me itkch bolu shkto nai tr radel me.
+I lovee youu soo muchhh my Modakk khup khup khup saara❤️ </div>
+</body>
+</html>

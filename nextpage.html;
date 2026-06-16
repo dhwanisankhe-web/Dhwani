@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Night</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .movie-box {
+            background-color: rgba(255,255,255,0.1);
+            padding: 60px 80px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 0 0 20px 0;
+            color: #ff6b6b;
+        }
+
+        p {
+            font-size: 24px;
+            margin: 15px 0;
+        }
+
+        .popcorn {
+            font-size: 70px;
+            margin: 30px 0;
+        }
+
+        .button-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #ff4500, #ff6b35);
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="movie-box">
+        <h1>🍿 Movie Night for Today! 🍿</h1>
+        <p>Popcorn ready?</p>
+        <p>Let's watch together ❤️</p>
+        <div class="popcorn">🎬 ✨ 🎬 ✨ 🎬</div>
+    </div>
+
+    <div class="button-container">
+        <button onclick="showSorry()">1. Sorry</button>
+        <button onclick="goBack()">2. Back to Welcome</button>
+    </div>
+
+    <script>
+        function showSorry() {
+            alert("Sorry my love ❤️ Forgive me please?");
+        }
+
+        function goBack() {
+            window.location.href = "nextpage.html";
+        }
+    </script>
+</body>
+</html>
